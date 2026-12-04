@@ -1,0 +1,1 @@
+document.getElementById('songForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('success').innerHTML='<h3>✅ Спасибо! Мы скоро свяжемся с вами.</h3>';this.reset();});
