@@ -1,1 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Песня на заказ | Корпоративы, Новый год, День рождения</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+
+.hero{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+text-align:center;
+padding:100px 20px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:900px;
+margin:0 auto 30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ff9800;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#e68900;
+}
+
+.section{
+max-width:1200px;
+margin:auto;
+padding:70px 20px;
+}
+
+.section h2{
+text-align:center;
+font-size:34px;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.examples{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.example{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.audio-placeholder{
+height:55px;
+background:#edf2f7;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:8px;
+margin-top:15px;
+font-weight:bold;
+color:#666;
+}
+
+form{
+max-width:700px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+input,
+textarea,
+select{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:1px solid #d7d7d7;
+border-radius:8px;
+font-size:16px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#28a745;
+border:none;
+border-radius:8px;
+font-size:18px;
+color:white;
+cursor:pointer;
+}
+
+.contacts{
+text-align:center;
+margin-top:40px;
+}
+
+.contact-buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.tg-btn,
+.max-btn{
+padding:15px 25px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+color:white;
+}
+
+.tg-btn{
+background:#0088cc;
+}
+
+.max-btn{
+background:#7b42f6;
+}
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:34px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<section class="hero">
+
+<h1>🎵 Песня, написанная специально для вашего праздника</h1>
+
+<p>
+Корпоратив • Новый год • День рождения • Юбилей • Поздравление коллег • Поздравление руководителя
+</p>
+
+<a href="#order" class="btn">
+Оставить заявку
+</a>
+
+</section>
+
+<section class="section">
+
+<h2>Почему заказывают именно персональную песню?</h2>
+
+<div class="cards">
+
+<div class="card">
+🎁 Необычный подарок, который вызывает настоящие эмоции
+</div>
+
+<div class="card">
+📝 Текст создаётся по истории конкретного человека или коллектива
+</div>
+
+<div class="card">
+🎤 Современное профессиональное звучание в любом стиле
+</div>
+
+<div class="card">
+⚡ Готовность от 24 часов
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Что вы получите</h2>
+
+<div class="cards">
+
+<div class="card">
+🎵 Уникальную песню, созданную специально под ваш праздник
+</div>
+
+<div class="card">
+🏆 Упоминание достижений, интересных фактов и внутренних шуток
+</div>
+
+<div class="card">
+📱 Готовый MP3-файл для отправки и воспроизведения на мероприятии
+</div>
+
+<div class="card">
+💥 Яркое поздравление, которое будут обсуждать ещё долго
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Примеры работ</h2>
+
+<div class="examples">
+
+<div class="example">
+<h3>⚡ Корпоратив для электрослужбы</h3>
+<p>Поздравление сотрудников и руководителя компании.</p>
+
+<audio controls style="width:100%;margin-top:15px;">
+<source src="audio/demo1.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<div class="example">
+<h3>🎄 Новогодняя песня для коллектива</h3>
+<p>Праздничное поздравление с достижениями за год.</p>
+
+<audio controls style="width:100%;margin-top:15px;">
+<source src="audio/demo2.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<div class="example">
+<h3>🎂 Поздравление на день рождения</h3>
+<p>Персональная композиция по истории именинника.</p>
+
+<audio controls style="width:100%;margin-top:15px;">
+<source src="audio/demo3.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="order">
+
+<h2>Оставить заявку</h2>
+
+<form>
+
+<input type="text" placeholder="Ваше имя">
+
+<input type="text" placeholder="Телефон, Telegram или MAX">
+
+<select>
+<option>Выберите повод</option>
+<option>Корпоратив</option>
+<option>Новый год</option>
+<option>День рождения</option>
+<option>Юбилей</option>
+<option>Другое событие</option>
+</select>
+
+<textarea rows="7" placeholder="Расскажите о человеке или коллективе: имена, достижения, интересные факты, шутки, пожелания, повод для поздравления"></textarea>
+
+<button type="button" onclick="alert('Спасибо за заявку! Напишите мне в Telegram или MAX для быстрого оформления заказа.')">
+Отправить заявку
+</button>
+
+</form>
+
+<div class="contacts">
+
+<h3>Или свяжитесь со мной напрямую</h3>
+
+<div class="contact-buttons">
+
+<a class="tg-btn" href="https://t.me/coolzmey" target="_blank">
+📲 Telegram
+</a>
+
+<a class="max-btn" href="https://max.ru/join/akN7qEKo_PQ2Sf1BCUeeIiU27guvswPn4ZctYfWL1AA" target="_blank">
+💬 MAX
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Персональные песни на заказ</p>
+
+<p style="margin-top:10px">
+Каждая композиция создаётся индивидуально под заказчика
+</p>
+
+</footer>
+
+</body>
+</html>
